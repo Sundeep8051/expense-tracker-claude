@@ -508,6 +508,43 @@ a { color: inherit; text-decoration: none; }
 }
 
 /* ------------------------------------------------------------------ */
+/* Legal pages (Terms, Privacy)                                        */
+/* ------------------------------------------------------------------ */
+
+.legal-section { padding: 4rem 2rem; }
+
+.legal-inner { max-width: 720px; margin: 0 auto; }
+
+.legal-title {
+    font-family: 'DM Serif Display', serif;
+    font-size: 2.5rem;
+    color: var(--ink);
+    margin-bottom: 0.5rem;
+}
+
+.legal-updated {
+    color: var(--ink-muted);
+    font-size: 0.9rem;
+    margin-bottom: 2.5rem;
+}
+
+.legal-heading {
+    font-size: 1.2rem;
+    font-weight: 600;
+    color: var(--ink);
+    margin: 2rem 0 0.75rem;
+}
+
+.legal-body {
+    color: var(--ink-soft);
+    line-height: 1.7;
+}
+
+@media (max-width: 600px) {
+    .legal-section { padding: 3rem 1rem; }
+}
+
+/* ------------------------------------------------------------------ */
 /* Responsive                                                          */
 /* ------------------------------------------------------------------ */
 
